@@ -1,0 +1,1622 @@
+{
+  "categories": [
+    {
+      "nom": "Accions",
+      "seleccionable": false,
+      "text_frase": null,
+      "icona": null,
+      "subcategories": [
+        {
+          "nom": "Moviment",
+          "seleccionable": false,
+          "text_frase": null,
+          "icona": null,
+          "paraules": [
+            {
+              "nom": "Anar",
+              "icona": null,
+              "id": "accions_moviment_anar",
+              "subcategories": [],
+              "paraules": []
+            },
+            {
+              "nom": "Venir",
+              "icona": null,
+              "id": "accions_moviment_venir",
+              "subcategories": [],
+              "paraules": []
+            },
+            {
+              "nom": "Sortir",
+              "icona": null,
+              "id": "accions_moviment_sortir",
+              "subcategories": [],
+              "paraules": []
+            },
+            {
+              "nom": "Entrar",
+              "icona": null,
+              "id": "accions_moviment_entrar",
+              "subcategories": [],
+              "paraules": []
+            },
+            {
+              "nom": "Pujar",
+              "icona": null,
+              "id": "accions_moviment_pujar",
+              "subcategories": [],
+              "paraules": []
+            },
+            {
+              "nom": "Baixar",
+              "icona": null,
+              "id": "accions_moviment_baixar",
+              "subcategories": [],
+              "paraules": []
+            },
+            {
+              "nom": "Caminar",
+              "icona": null,
+              "id": "accions_moviment_caminar",
+              "subcategories": [],
+              "paraules": []
+            },
+            {
+              "nom": "Córrer",
+              "icona": null,
+              "id": "accions_moviment_correr",
+              "subcategories": [],
+              "paraules": []
+            }
+          ],
+          "id": "accions_moviment",
+          "subcategories": []
+        },
+        {
+          "nom": "Dia a dia",
+          "seleccionable": false,
+          "text_frase": null,
+          "icona": null,
+          "paraules": [
+            {
+              "nom": "Dormir",
+              "icona": null,
+              "id": "accions_dia_a_dia_dormir",
+              "subcategories": [],
+              "paraules": []
+            },
+            {
+              "nom": "Descansar",
+              "icona": null,
+              "id": "accions_dia_a_dia_descansar",
+              "subcategories": [],
+              "paraules": []
+            },
+            {
+              "nom": "Treballar",
+              "icona": null,
+              "id": "accions_dia_a_dia_treballar",
+              "subcategories": [],
+              "paraules": []
+            },
+            {
+              "nom": "Llegir",
+              "icona": null,
+              "id": "accions_dia_a_dia_llegir",
+              "subcategories": [],
+              "paraules": []
+            },
+            {
+              "nom": "Escriure",
+              "icona": null,
+              "id": "accions_dia_a_dia_escriure",
+              "subcategories": [],
+              "paraules": []
+            },
+            {
+              "nom": "Dutxar-se",
+              "icona": null,
+              "id": "accions_dia_a_dia_dutxar_se",
+              "subcategories": [],
+              "paraules": []
+            },
+            {
+              "nom": "Vestir-se",
+              "icona": null,
+              "id": "accions_dia_a_dia_vestir_se",
+              "subcategories": [],
+              "paraules": []
+            }
+          ],
+          "subcategories": [
+            {
+              "nom": "Menjar",
+              "seleccionable": true,
+              "text_frase": "Menjar",
+              "icona": null,
+              "paraules": [
+                {
+                  "nom": "Poma",
+                  "icona": null,
+                  "id": "accions_dia_a_dia_menjar_poma",
+                  "subcategories": [],
+                  "paraules": []
+                },
+                {
+                  "nom": "Plàtan",
+                  "icona": null,
+                  "id": "accions_dia_a_dia_menjar_platan",
+                  "subcategories": [],
+                  "paraules": []
+                },
+                {
+                  "nom": "Taronja",
+                  "icona": null,
+                  "id": "accions_dia_a_dia_menjar_taronja",
+                  "subcategories": [],
+                  "paraules": []
+                },
+                {
+                  "nom": "Mandarina",
+                  "icona": null,
+                  "id": "accions_dia_a_dia_menjar_mandarina",
+                  "subcategories": [],
+                  "paraules": []
+                },
+                {
+                  "nom": "Pera",
+                  "icona": null,
+                  "id": "accions_dia_a_dia_menjar_pera",
+                  "subcategories": [],
+                  "paraules": []
+                },
+                {
+                  "nom": "Maduixa",
+                  "icona": null,
+                  "id": "accions_dia_a_dia_menjar_maduixa",
+                  "subcategories": [],
+                  "paraules": []
+                },
+                {
+                  "nom": "Raïm",
+                  "icona": null,
+                  "id": "accions_dia_a_dia_menjar_raim",
+                  "subcategories": [],
+                  "paraules": []
+                },
+                {
+                  "nom": "Síndria",
+                  "icona": null,
+                  "id": "accions_dia_a_dia_menjar_sindria",
+                  "subcategories": [],
+                  "paraules": []
+                },
+                {
+                  "nom": "Tomàquet",
+                  "icona": null,
+                  "id": "accions_dia_a_dia_menjar_tomaquet",
+                  "subcategories": [],
+                  "paraules": []
+                },
+                {
+                  "nom": "Enciam",
+                  "icona": null,
+                  "id": "accions_dia_a_dia_menjar_enciam",
+                  "subcategories": [],
+                  "paraules": []
+                },
+                {
+                  "nom": "Pastanaga",
+                  "icona": null,
+                  "id": "accions_dia_a_dia_menjar_pastanaga",
+                  "subcategories": [],
+                  "paraules": []
+                },
+                {
+                  "nom": "Patata",
+                  "icona": null,
+                  "id": "accions_dia_a_dia_menjar_patata",
+                  "subcategories": [],
+                  "paraules": []
+                },
+                {
+                  "nom": "Ceba",
+                  "icona": null,
+                  "id": "accions_dia_a_dia_menjar_ceba",
+                  "subcategories": [],
+                  "paraules": []
+                },
+                {
+                  "nom": "Carbassó",
+                  "icona": null,
+                  "id": "accions_dia_a_dia_menjar_carbasso",
+                  "subcategories": [],
+                  "paraules": []
+                },
+                {
+                  "nom": "Pebrot",
+                  "icona": null,
+                  "id": "accions_dia_a_dia_menjar_pebrot",
+                  "subcategories": [],
+                  "paraules": []
+                },
+                {
+                  "nom": "Bròquil",
+                  "icona": null,
+                  "id": "accions_dia_a_dia_menjar_broquil",
+                  "subcategories": [],
+                  "paraules": []
+                },
+                {
+                  "nom": "Pa",
+                  "icona": null,
+                  "id": "accions_dia_a_dia_menjar_pa",
+                  "subcategories": [],
+                  "paraules": []
+                },
+                {
+                  "nom": "Arròs",
+                  "icona": null,
+                  "id": "accions_dia_a_dia_menjar_arros",
+                  "subcategories": [],
+                  "paraules": []
+                },
+                {
+                  "nom": "Pasta",
+                  "icona": null,
+                  "id": "accions_dia_a_dia_menjar_pasta",
+                  "subcategories": [],
+                  "paraules": []
+                },
+                {
+                  "nom": "Carn",
+                  "icona": null,
+                  "id": "accions_dia_a_dia_menjar_carn",
+                  "subcategories": [],
+                  "paraules": []
+                },
+                {
+                  "nom": "Peix",
+                  "icona": null,
+                  "id": "accions_dia_a_dia_menjar_peix",
+                  "subcategories": [],
+                  "paraules": []
+                },
+                {
+                  "nom": "Ous",
+                  "icona": null,
+                  "id": "accions_dia_a_dia_menjar_ous",
+                  "subcategories": [],
+                  "paraules": []
+                },
+                {
+                  "nom": "Formatge",
+                  "icona": null,
+                  "id": "accions_dia_a_dia_menjar_formatge",
+                  "subcategories": [],
+                  "paraules": []
+                },
+                {
+                  "nom": "Amanida",
+                  "icona": null,
+                  "id": "accions_dia_a_dia_menjar_amanida",
+                  "subcategories": [],
+                  "paraules": []
+                },
+                {
+                  "nom": "Sopa",
+                  "icona": null,
+                  "id": "accions_dia_a_dia_menjar_sopa",
+                  "subcategories": [],
+                  "paraules": []
+                },
+                {
+                  "nom": "Entrepà",
+                  "icona": null,
+                  "id": "accions_dia_a_dia_menjar_entrepa",
+                  "subcategories": [],
+                  "paraules": []
+                },
+                {
+                  "nom": "Esmorzar",
+                  "icona": null,
+                  "id": "accions_dia_a_dia_menjar_esmorzar",
+                  "subcategories": [],
+                  "paraules": []
+                },
+                {
+                  "nom": "Dinar",
+                  "icona": null,
+                  "id": "accions_dia_a_dia_menjar_dinar",
+                  "subcategories": [],
+                  "paraules": []
+                },
+                {
+                  "nom": "Berenar",
+                  "icona": null,
+                  "id": "accions_dia_a_dia_menjar_berenar",
+                  "subcategories": [],
+                  "paraules": []
+                },
+                {
+                  "nom": "Sopar",
+                  "icona": null,
+                  "id": "accions_dia_a_dia_menjar_sopar",
+                  "subcategories": [],
+                  "paraules": []
+                },
+                {
+                  "nom": "Postres",
+                  "icona": null,
+                  "id": "accions_dia_a_dia_menjar_postres",
+                  "subcategories": [],
+                  "paraules": []
+                }
+              ],
+              "id": "accions_dia_a_dia_menjar",
+              "subcategories": []
+            },
+            {
+              "nom": "Beure",
+              "seleccionable": true,
+              "text_frase": "Beure",
+              "icona": null,
+              "paraules": [
+                {
+                  "nom": "Aigua",
+                  "icona": null,
+                  "id": "accions_dia_a_dia_beure_aigua",
+                  "subcategories": [],
+                  "paraules": []
+                },
+                {
+                  "nom": "Aigua amb gas",
+                  "icona": null,
+                  "id": "accions_dia_a_dia_beure_aigua_amb_gas",
+                  "subcategories": [],
+                  "paraules": []
+                },
+                {
+                  "nom": "Cafè",
+                  "icona": null,
+                  "id": "accions_dia_a_dia_beure_cafe",
+                  "subcategories": [],
+                  "paraules": []
+                },
+                {
+                  "nom": "Te",
+                  "icona": null,
+                  "id": "accions_dia_a_dia_beure_te",
+                  "subcategories": [],
+                  "paraules": []
+                },
+                {
+                  "nom": "Llet",
+                  "icona": null,
+                  "id": "accions_dia_a_dia_beure_llet",
+                  "subcategories": [],
+                  "paraules": []
+                },
+                {
+                  "nom": "Suc de taronja",
+                  "icona": null,
+                  "id": "accions_dia_a_dia_beure_suc_de_taronja",
+                  "subcategories": [],
+                  "paraules": []
+                },
+                {
+                  "nom": "Llimonada",
+                  "icona": null,
+                  "id": "accions_dia_a_dia_beure_llimonada",
+                  "subcategories": [],
+                  "paraules": []
+                },
+                {
+                  "nom": "Infusió",
+                  "icona": null,
+                  "id": "accions_dia_a_dia_beure_infusio",
+                  "subcategories": [],
+                  "paraules": []
+                }
+              ],
+              "id": "accions_dia_a_dia_beure",
+              "subcategories": []
+            }
+          ],
+          "id": "accions_dia_a_dia"
+        },
+        {
+          "nom": "Parlar",
+          "seleccionable": true,
+          "text_frase": "Parlar",
+          "icona": null,
+          "paraules": [
+            {
+              "nom": "Parlar",
+              "icona": null,
+              "id": "accions_parlar_parlar",
+              "subcategories": [],
+              "paraules": []
+            },
+            {
+              "nom": "Escoltar",
+              "icona": null,
+              "id": "accions_parlar_escoltar",
+              "subcategories": [],
+              "paraules": []
+            },
+            {
+              "nom": "Preguntar",
+              "icona": null,
+              "id": "accions_parlar_preguntar",
+              "subcategories": [],
+              "paraules": []
+            },
+            {
+              "nom": "Respondre",
+              "icona": null,
+              "id": "accions_parlar_respondre",
+              "subcategories": [],
+              "paraules": []
+            },
+            {
+              "nom": "Explicar",
+              "icona": null,
+              "id": "accions_parlar_explicar",
+              "subcategories": [],
+              "paraules": []
+            },
+            {
+              "nom": "Demanar",
+              "icona": null,
+              "id": "accions_parlar_demanar",
+              "subcategories": [],
+              "paraules": []
+            },
+            {
+              "nom": "Agrair",
+              "icona": null,
+              "id": "accions_parlar_agrair",
+              "subcategories": [],
+              "paraules": []
+            }
+          ],
+          "id": "accions_parlar",
+          "subcategories": []
+        }
+      ],
+      "id": "accions",
+      "paraules": []
+    },
+    {
+      "nom": "Llocs",
+      "seleccionable": false,
+      "text_frase": null,
+      "icona": null,
+      "subcategories": [
+        {
+          "nom": "Casa",
+          "seleccionable": true,
+          "text_frase": "Casa",
+          "icona": null,
+          "paraules": [
+            {
+              "nom": "Casa",
+              "icona": null,
+              "id": "llocs_casa_casa",
+              "subcategories": [],
+              "paraules": []
+            },
+            {
+              "nom": "Cuina",
+              "icona": null,
+              "id": "llocs_casa_cuina",
+              "subcategories": [],
+              "paraules": []
+            },
+            {
+              "nom": "Menjador",
+              "icona": null,
+              "id": "llocs_casa_menjador",
+              "subcategories": [],
+              "paraules": []
+            },
+            {
+              "nom": "Habitació",
+              "icona": null,
+              "id": "llocs_casa_habitacio",
+              "subcategories": [],
+              "paraules": []
+            },
+            {
+              "nom": "Bany",
+              "icona": null,
+              "id": "llocs_casa_bany",
+              "subcategories": [],
+              "paraules": []
+            },
+            {
+              "nom": "Terrassa",
+              "icona": null,
+              "id": "llocs_casa_terrassa",
+              "subcategories": [],
+              "paraules": []
+            }
+          ],
+          "id": "llocs_casa",
+          "subcategories": []
+        },
+        {
+          "nom": "Carrer",
+          "seleccionable": true,
+          "text_frase": "Carrer",
+          "icona": null,
+          "paraules": [
+            {
+              "nom": "Carrer",
+              "icona": null,
+              "id": "llocs_carrer_carrer",
+              "subcategories": [],
+              "paraules": []
+            },
+            {
+              "nom": "Parc",
+              "icona": null,
+              "id": "llocs_carrer_parc",
+              "subcategories": [],
+              "paraules": []
+            },
+            {
+              "nom": "Plaça",
+              "icona": null,
+              "id": "llocs_carrer_placa",
+              "subcategories": [],
+              "paraules": []
+            },
+            {
+              "nom": "Biblioteca",
+              "icona": null,
+              "id": "llocs_carrer_biblioteca",
+              "subcategories": [],
+              "paraules": []
+            },
+            {
+              "nom": "Botiga",
+              "icona": null,
+              "id": "llocs_carrer_botiga",
+              "subcategories": [],
+              "paraules": []
+            },
+            {
+              "nom": "Restaurant",
+              "icona": null,
+              "id": "llocs_carrer_restaurant",
+              "subcategories": [],
+              "paraules": []
+            },
+            {
+              "nom": "Cafeteria",
+              "icona": null,
+              "id": "llocs_carrer_cafeteria",
+              "subcategories": [],
+              "paraules": []
+            }
+          ],
+          "id": "llocs_carrer",
+          "subcategories": []
+        },
+        {
+          "nom": "Serveis",
+          "seleccionable": false,
+          "text_frase": null,
+          "icona": null,
+          "paraules": [
+            {
+              "nom": "Hospital",
+              "icona": null,
+              "id": "llocs_serveis_hospital",
+              "subcategories": [],
+              "paraules": []
+            },
+            {
+              "nom": "CAP",
+              "icona": null,
+              "id": "llocs_serveis_cap",
+              "subcategories": [],
+              "paraules": []
+            },
+            {
+              "nom": "Farmàcia",
+              "icona": null,
+              "id": "llocs_serveis_farmacia",
+              "subcategories": [],
+              "paraules": []
+            },
+            {
+              "nom": "Banc",
+              "icona": null,
+              "id": "llocs_serveis_banc",
+              "subcategories": [],
+              "paraules": []
+            },
+            {
+              "nom": "Correus",
+              "icona": null,
+              "id": "llocs_serveis_correus",
+              "subcategories": [],
+              "paraules": []
+            },
+            {
+              "nom": "Ajuntament",
+              "icona": null,
+              "id": "llocs_serveis_ajuntament",
+              "subcategories": [],
+              "paraules": []
+            }
+          ],
+          "id": "llocs_serveis",
+          "subcategories": []
+        }
+      ],
+      "id": "llocs",
+      "paraules": []
+    },
+    {
+      "nom": "Salut",
+      "seleccionable": false,
+      "text_frase": null,
+      "icona": null,
+      "subcategories": [
+        {
+          "nom": "Em fa mal",
+          "seleccionable": false,
+          "text_frase": null,
+          "icona": null,
+          "paraules": [
+            {
+              "nom": "Dolor",
+              "icona": null,
+              "id": "salut_em_fa_mal_dolor",
+              "subcategories": [],
+              "paraules": []
+            },
+            {
+              "nom": "Mal de cap",
+              "icona": null,
+              "id": "salut_em_fa_mal_mal_de_cap",
+              "subcategories": [],
+              "paraules": []
+            },
+            {
+              "nom": "Mal de panxa",
+              "icona": null,
+              "id": "salut_em_fa_mal_mal_de_panxa",
+              "subcategories": [],
+              "paraules": []
+            },
+            {
+              "nom": "Mareig",
+              "icona": null,
+              "id": "salut_em_fa_mal_mareig",
+              "subcategories": [],
+              "paraules": []
+            },
+            {
+              "nom": "Nàusees",
+              "icona": null,
+              "id": "salut_em_fa_mal_nausees",
+              "subcategories": [],
+              "paraules": []
+            },
+            {
+              "nom": "Cansament",
+              "icona": null,
+              "id": "salut_em_fa_mal_cansament",
+              "subcategories": [],
+              "paraules": []
+            },
+            {
+              "nom": "Febre",
+              "icona": null,
+              "id": "salut_em_fa_mal_febre",
+              "subcategories": [],
+              "paraules": []
+            },
+            {
+              "nom": "Tos",
+              "icona": null,
+              "id": "salut_em_fa_mal_tos",
+              "subcategories": [],
+              "paraules": []
+            }
+          ],
+          "id": "salut_em_fa_mal",
+          "subcategories": []
+        },
+        {
+          "nom": "Cures",
+          "seleccionable": false,
+          "text_frase": null,
+          "icona": null,
+          "paraules": [
+            {
+              "nom": "Medicament",
+              "icona": null,
+              "id": "salut_cures_medicament",
+              "subcategories": [],
+              "paraules": []
+            },
+            {
+              "nom": "Pastilla",
+              "icona": null,
+              "id": "salut_cures_pastilla",
+              "subcategories": [],
+              "paraules": []
+            },
+            {
+              "nom": "Crema",
+              "icona": null,
+              "id": "salut_cures_crema",
+              "subcategories": [],
+              "paraules": []
+            },
+            {
+              "nom": "Injecció",
+              "icona": null,
+              "id": "salut_cures_injeccio",
+              "subcategories": [],
+              "paraules": []
+            },
+            {
+              "nom": "Fisio",
+              "icona": null,
+              "id": "salut_cures_fisio",
+              "subcategories": [],
+              "paraules": []
+            },
+            {
+              "nom": "Metge",
+              "icona": null,
+              "id": "salut_cures_metge",
+              "subcategories": [],
+              "paraules": []
+            }
+          ],
+          "id": "salut_cures",
+          "subcategories": []
+        },
+        {
+          "nom": "Cos",
+          "seleccionable": false,
+          "text_frase": null,
+          "icona": null,
+          "paraules": [
+            {
+              "nom": "Cap",
+              "icona": null,
+              "id": "salut_cos_cap",
+              "subcategories": [],
+              "paraules": []
+            },
+            {
+              "nom": "Ull",
+              "icona": null,
+              "id": "salut_cos_ull",
+              "subcategories": [],
+              "paraules": []
+            },
+            {
+              "nom": "Orella",
+              "icona": null,
+              "id": "salut_cos_orella",
+              "subcategories": [],
+              "paraules": []
+            },
+            {
+              "nom": "Boca",
+              "icona": null,
+              "id": "salut_cos_boca",
+              "subcategories": [],
+              "paraules": []
+            },
+            {
+              "nom": "Coll",
+              "icona": null,
+              "id": "salut_cos_coll",
+              "subcategories": [],
+              "paraules": []
+            },
+            {
+              "nom": "Braç",
+              "icona": null,
+              "id": "salut_cos_brac",
+              "subcategories": [],
+              "paraules": []
+            },
+            {
+              "nom": "Mà",
+              "icona": null,
+              "id": "salut_cos_ma",
+              "subcategories": [],
+              "paraules": []
+            },
+            {
+              "nom": "Esquena",
+              "icona": null,
+              "id": "salut_cos_esquena",
+              "subcategories": [],
+              "paraules": []
+            },
+            {
+              "nom": "Panxa",
+              "icona": null,
+              "id": "salut_cos_panxa",
+              "subcategories": [],
+              "paraules": []
+            },
+            {
+              "nom": "Cama",
+              "icona": null,
+              "id": "salut_cos_cama",
+              "subcategories": [],
+              "paraules": []
+            },
+            {
+              "nom": "Peu",
+              "icona": null,
+              "id": "salut_cos_peu",
+              "subcategories": [],
+              "paraules": []
+            }
+          ],
+          "id": "salut_cos",
+          "subcategories": []
+        }
+      ],
+      "id": "salut",
+      "paraules": []
+    },
+    {
+      "nom": "Com estic",
+      "seleccionable": false,
+      "text_frase": null,
+      "icona": null,
+      "paraules": [
+        {
+          "nom": "Content",
+          "icona": null,
+          "id": "com_estic_content",
+          "subcategories": [],
+          "paraules": []
+        },
+        {
+          "nom": "Trist",
+          "icona": null,
+          "id": "com_estic_trist",
+          "subcategories": [],
+          "paraules": []
+        },
+        {
+          "nom": "Enfadat",
+          "icona": null,
+          "id": "com_estic_enfadat",
+          "subcategories": [],
+          "paraules": []
+        },
+        {
+          "nom": "Preocupat",
+          "icona": null,
+          "id": "com_estic_preocupat",
+          "subcategories": [],
+          "paraules": []
+        },
+        {
+          "nom": "Nerviós",
+          "icona": null,
+          "id": "com_estic_nervios",
+          "subcategories": [],
+          "paraules": []
+        },
+        {
+          "nom": "Tranquil",
+          "icona": null,
+          "id": "com_estic_tranquil",
+          "subcategories": [],
+          "paraules": []
+        },
+        {
+          "nom": "Espantat",
+          "icona": null,
+          "id": "com_estic_espantat",
+          "subcategories": [],
+          "paraules": []
+        },
+        {
+          "nom": "Avorrit",
+          "icona": null,
+          "id": "com_estic_avorrit",
+          "subcategories": [],
+          "paraules": []
+        },
+        {
+          "nom": "Cansat",
+          "icona": null,
+          "id": "com_estic_cansat",
+          "subcategories": [],
+          "paraules": []
+        },
+        {
+          "nom": "Satisfet",
+          "icona": null,
+          "id": "com_estic_satisfet",
+          "subcategories": [],
+          "paraules": []
+        }
+      ],
+      "id": "com_estic",
+      "subcategories": []
+    },
+    {
+      "nom": "Comunicació",
+      "seleccionable": false,
+      "text_frase": null,
+      "icona": null,
+      "subcategories": [
+        {
+          "nom": "Respostes",
+          "seleccionable": false,
+          "text_frase": null,
+          "icona": null,
+          "paraules": [
+            {
+              "nom": "Sí",
+              "icona": null,
+              "id": "comunicacio_respostes_si",
+              "subcategories": [],
+              "paraules": []
+            },
+            {
+              "nom": "No",
+              "icona": null,
+              "id": "comunicacio_respostes_no",
+              "subcategories": [],
+              "paraules": []
+            },
+            {
+              "nom": "Potser",
+              "icona": null,
+              "id": "comunicacio_respostes_potser",
+              "subcategories": [],
+              "paraules": []
+            },
+            {
+              "nom": "D'acord",
+              "icona": null,
+              "id": "comunicacio_respostes_d_acord",
+              "subcategories": [],
+              "paraules": []
+            },
+            {
+              "nom": "No ho sé",
+              "icona": null,
+              "id": "comunicacio_respostes_no_ho_se",
+              "subcategories": [],
+              "paraules": []
+            },
+            {
+              "nom": "No ho entenc",
+              "icona": null,
+              "id": "comunicacio_respostes_no_ho_entenc",
+              "subcategories": [],
+              "paraules": []
+            },
+            {
+              "nom": "Repeteix, si us plau",
+              "icona": null,
+              "id": "comunicacio_respostes_repeteix_si_us_plau",
+              "subcategories": [],
+              "paraules": []
+            },
+            {
+              "nom": "Ajuda",
+              "icona": null,
+              "id": "comunicacio_respostes_ajuda",
+              "subcategories": [],
+              "paraules": []
+            },
+            {
+              "nom": "Gràcies",
+              "icona": null,
+              "id": "comunicacio_respostes_gracies",
+              "subcategories": [],
+              "paraules": []
+            },
+            {
+              "nom": "Perdó",
+              "icona": null,
+              "id": "comunicacio_respostes_perdo",
+              "subcategories": [],
+              "paraules": []
+            },
+            {
+              "nom": "Hola",
+              "icona": null,
+              "id": "comunicacio_respostes_hola",
+              "subcategories": [],
+              "paraules": []
+            },
+            {
+              "nom": "Adeu",
+              "icona": null,
+              "id": "comunicacio_respostes_adeu",
+              "subcategories": [],
+              "paraules": []
+            }
+          ],
+          "id": "comunicacio_respostes",
+          "subcategories": []
+        },
+        {
+          "nom": "Opinió",
+          "seleccionable": false,
+          "text_frase": null,
+          "icona": null,
+          "paraules": [
+            {
+              "nom": "M'agrada",
+              "icona": null,
+              "id": "comunicacio_opinio_m_agrada",
+              "subcategories": [],
+              "paraules": []
+            },
+            {
+              "nom": "No m'agrada",
+              "icona": null,
+              "id": "comunicacio_opinio_no_m_agrada",
+              "subcategories": [],
+              "paraules": []
+            },
+            {
+              "nom": "Prefereixo",
+              "icona": null,
+              "id": "comunicacio_opinio_prefereixo",
+              "subcategories": [],
+              "paraules": []
+            },
+            {
+              "nom": "Vull",
+              "icona": null,
+              "id": "comunicacio_opinio_vull",
+              "subcategories": [],
+              "paraules": []
+            },
+            {
+              "nom": "No vull",
+              "icona": null,
+              "id": "comunicacio_opinio_no_vull",
+              "subcategories": [],
+              "paraules": []
+            },
+            {
+              "nom": "Penso",
+              "icona": null,
+              "id": "comunicacio_opinio_penso",
+              "subcategories": [],
+              "paraules": []
+            },
+            {
+              "nom": "Crec que sí",
+              "icona": null,
+              "id": "comunicacio_opinio_crec_que_si",
+              "subcategories": [],
+              "paraules": []
+            },
+            {
+              "nom": "Crec que no",
+              "icona": null,
+              "id": "comunicacio_opinio_crec_que_no",
+              "subcategories": [],
+              "paraules": []
+            },
+            {
+              "nom": "Estic d'acord",
+              "icona": null,
+              "id": "comunicacio_opinio_estic_d_acord",
+              "subcategories": [],
+              "paraules": []
+            },
+            {
+              "nom": "No estic d'acord",
+              "icona": null,
+              "id": "comunicacio_opinio_no_estic_d_acord",
+              "subcategories": [],
+              "paraules": []
+            }
+          ],
+          "id": "comunicacio_opinio",
+          "subcategories": []
+        }
+      ],
+      "paraules": [],
+      "id": "comunicacio"
+    },
+    {
+      "nom": "Temps",
+      "seleccionable": false,
+      "text_frase": null,
+      "icona": null,
+      "subcategories": [
+        {
+          "nom": "Quan",
+          "seleccionable": false,
+          "text_frase": null,
+          "icona": null,
+          "paraules": [
+            {
+              "nom": "Matí",
+              "icona": null,
+              "id": "temps_quan_mati",
+              "subcategories": [],
+              "paraules": []
+            },
+            {
+              "nom": "Migdia",
+              "icona": null,
+              "id": "temps_quan_migdia",
+              "subcategories": [],
+              "paraules": []
+            },
+            {
+              "nom": "Tarda",
+              "icona": null,
+              "id": "temps_quan_tarda",
+              "subcategories": [],
+              "paraules": []
+            },
+            {
+              "nom": "Vespre",
+              "icona": null,
+              "id": "temps_quan_vespre",
+              "subcategories": [],
+              "paraules": []
+            },
+            {
+              "nom": "Nit",
+              "icona": null,
+              "id": "temps_quan_nit",
+              "subcategories": [],
+              "paraules": []
+            }
+          ],
+          "id": "temps_quan",
+          "subcategories": []
+        },
+        {
+          "nom": "Dies",
+          "seleccionable": false,
+          "text_frase": null,
+          "icona": null,
+          "paraules": [
+            {
+              "nom": "Avui",
+              "icona": null,
+              "id": "temps_dies_avui",
+              "subcategories": [],
+              "paraules": []
+            },
+            {
+              "nom": "Demà",
+              "icona": null,
+              "id": "temps_dies_dema",
+              "subcategories": [],
+              "paraules": []
+            },
+            {
+              "nom": "Ahir",
+              "icona": null,
+              "id": "temps_dies_ahir",
+              "subcategories": [],
+              "paraules": []
+            },
+            {
+              "nom": "Ara",
+              "icona": null,
+              "id": "temps_dies_ara",
+              "subcategories": [],
+              "paraules": []
+            },
+            {
+              "nom": "Després",
+              "icona": null,
+              "id": "temps_dies_despres",
+              "subcategories": [],
+              "paraules": []
+            },
+            {
+              "nom": "Abans",
+              "icona": null,
+              "id": "temps_dies_abans",
+              "subcategories": [],
+              "paraules": []
+            },
+            {
+              "nom": "Aviat",
+              "icona": null,
+              "id": "temps_dies_aviat",
+              "subcategories": [],
+              "paraules": []
+            },
+            {
+              "nom": "Més tard",
+              "icona": null,
+              "id": "temps_dies_mes_tard",
+              "subcategories": [],
+              "paraules": []
+            }
+          ],
+          "id": "temps_dies",
+          "subcategories": []
+        }
+      ],
+      "id": "temps",
+      "paraules": []
+    },
+    {
+      "nom": "Persones",
+      "seleccionable": false,
+      "text_frase": null,
+      "icona": null,
+      "subcategories": [
+        {
+          "nom": "Família",
+          "seleccionable": true,
+          "text_frase": "Família",
+          "icona": null,
+          "paraules": [
+            {
+              "nom": "Mare",
+              "icona": null,
+              "id": "persones_familia_mare",
+              "subcategories": [],
+              "paraules": []
+            },
+            {
+              "nom": "Pare",
+              "icona": null,
+              "id": "persones_familia_pare",
+              "subcategories": [],
+              "paraules": []
+            },
+            {
+              "nom": "Germà",
+              "icona": null,
+              "id": "persones_familia_germa",
+              "subcategories": [],
+              "paraules": []
+            },
+            {
+              "nom": "Germana",
+              "icona": null,
+              "id": "persones_familia_germana",
+              "subcategories": [],
+              "paraules": []
+            },
+            {
+              "nom": "Fill",
+              "icona": null,
+              "id": "persones_familia_fill",
+              "subcategories": [],
+              "paraules": []
+            },
+            {
+              "nom": "Filla",
+              "icona": null,
+              "id": "persones_familia_filla",
+              "subcategories": [],
+              "paraules": []
+            },
+            {
+              "nom": "Parella",
+              "icona": null,
+              "id": "persones_familia_parella",
+              "subcategories": [],
+              "paraules": []
+            },
+            {
+              "nom": "Avi",
+              "icona": null,
+              "id": "persones_familia_avi",
+              "subcategories": [],
+              "paraules": []
+            },
+            {
+              "nom": "Àvia",
+              "icona": null,
+              "id": "persones_familia_avia",
+              "subcategories": [],
+              "paraules": []
+            }
+          ],
+          "id": "persones_familia",
+          "subcategories": []
+        },
+        {
+          "nom": "Gent",
+          "seleccionable": false,
+          "text_frase": null,
+          "icona": null,
+          "paraules": [
+            {
+              "nom": "Amic",
+              "icona": null,
+              "id": "persones_gent_amic",
+              "subcategories": [],
+              "paraules": []
+            },
+            {
+              "nom": "Amiga",
+              "icona": null,
+              "id": "persones_gent_amiga",
+              "subcategories": [],
+              "paraules": []
+            },
+            {
+              "nom": "Veí",
+              "icona": null,
+              "id": "persones_gent_vei",
+              "subcategories": [],
+              "paraules": []
+            },
+            {
+              "nom": "Veïna",
+              "icona": null,
+              "id": "persones_gent_veina",
+              "subcategories": [],
+              "paraules": []
+            },
+            {
+              "nom": "Metge",
+              "icona": null,
+              "id": "persones_gent_metge",
+              "subcategories": [],
+              "paraules": []
+            },
+            {
+              "nom": "Metgessa",
+              "icona": null,
+              "id": "persones_gent_metgessa",
+              "subcategories": [],
+              "paraules": []
+            },
+            {
+              "nom": "Infermer",
+              "icona": null,
+              "id": "persones_gent_infermer",
+              "subcategories": [],
+              "paraules": []
+            },
+            {
+              "nom": "Infermera",
+              "icona": null,
+              "id": "persones_gent_infermera",
+              "subcategories": [],
+              "paraules": []
+            }
+          ],
+          "id": "persones_gent",
+          "subcategories": []
+        },
+        {
+          "nom": "Pronoms",
+          "seleccionable": false,
+          "text_frase": null,
+          "icona": null,
+          "subcategories": [
+            {
+              "nom": "Personals",
+              "seleccionable": false,
+              "text_frase": null,
+              "icona": null,
+              "paraules": [
+                {
+                  "nom": "Jo",
+                  "icona": null,
+                  "id": "persones_pronoms_personals_jo",
+                  "subcategories": [],
+                  "paraules": []
+                },
+                {
+                  "nom": "Tu",
+                  "icona": null,
+                  "id": "persones_pronoms_personals_tu",
+                  "subcategories": [],
+                  "paraules": []
+                },
+                {
+                  "nom": "Ell",
+                  "icona": null,
+                  "id": "persones_pronoms_personals_ell",
+                  "subcategories": [],
+                  "paraules": []
+                },
+                {
+                  "nom": "Ella",
+                  "icona": null,
+                  "id": "persones_pronoms_personals_ella",
+                  "subcategories": [],
+                  "paraules": []
+                },
+                {
+                  "nom": "Nosaltres",
+                  "icona": null,
+                  "id": "persones_pronoms_personals_nosaltres",
+                  "subcategories": [],
+                  "paraules": []
+                },
+                {
+                  "nom": "Vosaltres",
+                  "icona": null,
+                  "id": "persones_pronoms_personals_vosaltres",
+                  "subcategories": [],
+                  "paraules": []
+                },
+                {
+                  "nom": "Ells",
+                  "icona": null,
+                  "id": "persones_pronoms_personals_ells",
+                  "subcategories": [],
+                  "paraules": []
+                },
+                {
+                  "nom": "Elles",
+                  "icona": null,
+                  "id": "persones_pronoms_personals_elles",
+                  "subcategories": [],
+                  "paraules": []
+                }
+              ],
+              "id": "persones_pronoms_personals",
+              "subcategories": []
+            },
+            {
+              "nom": "Meu / Teu",
+              "seleccionable": false,
+              "text_frase": null,
+              "icona": null,
+              "paraules": [
+                {
+                  "nom": "Meu",
+                  "icona": null,
+                  "id": "persones_pronoms_meu_teu_meu",
+                  "subcategories": [],
+                  "paraules": []
+                },
+                {
+                  "nom": "Meva",
+                  "icona": null,
+                  "id": "persones_pronoms_meu_teu_meva",
+                  "subcategories": [],
+                  "paraules": []
+                },
+                {
+                  "nom": "Teu",
+                  "icona": null,
+                  "id": "persones_pronoms_meu_teu_teu",
+                  "subcategories": [],
+                  "paraules": []
+                },
+                {
+                  "nom": "Teva",
+                  "icona": null,
+                  "id": "persones_pronoms_meu_teu_teva",
+                  "subcategories": [],
+                  "paraules": []
+                },
+                {
+                  "nom": "Seu",
+                  "icona": null,
+                  "id": "persones_pronoms_meu_teu_seu",
+                  "subcategories": [],
+                  "paraules": []
+                },
+                {
+                  "nom": "Seva",
+                  "icona": null,
+                  "id": "persones_pronoms_meu_teu_seva",
+                  "subcategories": [],
+                  "paraules": []
+                },
+                {
+                  "nom": "Nostre",
+                  "icona": null,
+                  "id": "persones_pronoms_meu_teu_nostre",
+                  "subcategories": [],
+                  "paraules": []
+                },
+                {
+                  "nom": "Nostra",
+                  "icona": null,
+                  "id": "persones_pronoms_meu_teu_nostra",
+                  "subcategories": [],
+                  "paraules": []
+                }
+              ],
+              "id": "persones_pronoms_meu_teu",
+              "subcategories": []
+            }
+          ],
+          "id": "persones_pronoms",
+          "paraules": []
+        }
+      ],
+      "id": "persones",
+      "paraules": []
+    },
+    {
+      "nom": "Transport",
+      "seleccionable": false,
+      "text_frase": null,
+      "icona": null,
+      "paraules": [
+        {
+          "nom": "Cotxe",
+          "icona": null,
+          "id": "transport_cotxe",
+          "subcategories": [],
+          "paraules": []
+        },
+        {
+          "nom": "Autobús",
+          "icona": null,
+          "id": "transport_autobus",
+          "subcategories": [],
+          "paraules": []
+        },
+        {
+          "nom": "Tren",
+          "icona": null,
+          "id": "transport_tren",
+          "subcategories": [],
+          "paraules": []
+        },
+        {
+          "nom": "Metro",
+          "icona": null,
+          "id": "transport_metro",
+          "subcategories": [],
+          "paraules": []
+        },
+        {
+          "nom": "Taxi",
+          "icona": null,
+          "id": "transport_taxi",
+          "subcategories": [],
+          "paraules": []
+        },
+        {
+          "nom": "Bicicleta",
+          "icona": null,
+          "id": "transport_bicicleta",
+          "subcategories": [],
+          "paraules": []
+        },
+        {
+          "nom": "Avió",
+          "icona": null,
+          "id": "transport_avio",
+          "subcategories": [],
+          "paraules": []
+        },
+        {
+          "nom": "A peu",
+          "icona": null,
+          "id": "transport_a_peu",
+          "subcategories": [],
+          "paraules": []
+        }
+      ],
+      "id": "transport",
+      "subcategories": []
+    }
+  ]
+}
